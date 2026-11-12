@@ -1,0 +1,157 @@
+
+:root {
+    --lavender: #9B90B6;
+    --lavender-light: #EDE9F6;
+    --cream: #F5F1EA;
+    --taupe: #D6C7B3;
+    --charcoal: #1A1A1A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--lavender);
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--charcoal);
+    margin-left: 30px;
+    font-size: 13px;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.eyebrow {
+    color: var(--lavender);
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 75px);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--lavender);
+}
+
+.description {
+    max-width: 500px;
+    margin: 25px auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+.button {
+    display: inline-block;
+    background: var(--lavender);
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    margin-top: 15px;
+    border-radius: 3px;
+}
+
+.services {
+    padding: 80px 8%;
+    text-align: center;
+    background: white;
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 35px;
+    background: var(--cream);
+    line-height: 1.7;
+}
+
+.service-card h3 {
+    color: var(--lavender);
+    margin-bottom: 15px;
+}
+
+.about,
+.contact {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.about p,
+.contact p {
+    max-width: 550px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    color: #777;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+}
